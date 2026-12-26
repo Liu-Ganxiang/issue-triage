@@ -1,0 +1,20 @@
+# local environments
+.venv/
+venv/
+.streamlit/
+.env
+
+# python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# runtime artifacts
+data/feedback.jsonl
+*.log
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

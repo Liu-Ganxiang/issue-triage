@@ -1,0 +1,43 @@
+{
+  "total_issues": 610,
+  "by_label": {
+    "bug": 196,
+    "enhancement": 174,
+    "documentation": 142,
+    "question": 98
+  },
+  "by_repo_label": {
+    "gradio|bug": 100,
+    "gradio|documentation": 90,
+    "gradio|enhancement": 97,
+    "scikit-learn|bug": 96,
+    "scikit-learn|documentation": 52,
+    "scikit-learn|enhancement": 77,
+    "scikit-learn|question": 98
+  },
+  "skipped_prs": 361,
+  "skipped_multi_target": 29,
+  "duplicates_removed": 0,
+  "missing_body": 52,
+  "raw_sources": [
+    "gradio_bug",
+    "gradio_docs",
+    "gradio_enhancement",
+    "scikit-learn_bug",
+    "scikit-learn_documentation",
+    "scikit-learn_documentation_p2",
+    "scikit-learn_documentation_p3",
+    "scikit-learn_documentation_p4",
+    "scikit-learn_enhancement",
+    "scikit-learn_question"
+  ],
+  "label_map": {
+    "bug": "bug",
+    "Bug": "bug",
+    "enhancement": "enhancement",
+    "Enhancement": "enhancement",
+    "docs/website": "documentation",
+    "Documentation": "documentation",
+    "Question": "question"
+  }
+}

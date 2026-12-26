@@ -1,0 +1,1208 @@
+{
+  "dataset": {
+    "total": 610,
+    "train": 488,
+    "test": 122,
+    "by_label": {
+      "bug": 196,
+      "enhancement": 174,
+      "documentation": 142,
+      "question": 98
+    },
+    "by_repo": {
+      "scikit-learn": 323,
+      "gradio": 287
+    },
+    "by_repo_label": {
+      "gradio|bug": 100,
+      "gradio|documentation": 90,
+      "gradio|enhancement": 97,
+      "scikit-learn|bug": 96,
+      "scikit-learn|documentation": 52,
+      "scikit-learn|enhancement": 77,
+      "scikit-learn|question": 98
+    },
+    "missing_body": 52
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified_by": "label"
+  },
+  "rule": {
+    "accuracy": 0.680327868852459,
+    "macro_precision": 0.8109570214892554,
+    "macro_recall": 0.627518315018315,
+    "macro_f1": 0.6246500088605352,
+    "weighted_f1": 0.6525958462973132,
+    "per_class": {
+      "bug": {
+        "precision": 0.5507246376811594,
+        "recall": 0.9743589743589743,
+        "f1": 0.7037037037037037,
+        "support": 39
+      },
+      "enhancement": {
+        "precision": 0.9,
+        "recall": 0.5142857142857142,
+        "f1": 0.6545454545454545,
+        "support": 35
+      },
+      "documentation": {
+        "precision": 0.7931034482758621,
+        "recall": 0.8214285714285714,
+        "f1": 0.8070175438596491,
+        "support": 28
+      },
+      "question": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.3333333333333333,
+        "support": 20
+      }
+    },
+    "confusion_matrix": [
+      [
+        38,
+        0,
+        1,
+        0
+      ],
+      [
+        14,
+        18,
+        3,
+        0
+      ],
+      [
+        3,
+        2,
+        23,
+        0
+      ],
+      [
+        14,
+        0,
+        2,
+        4
+      ]
+    ],
+    "labels": [
+      "bug",
+      "enhancement",
+      "documentation",
+      "question"
+    ],
+    "n": 122,
+    "rule_coverage": 0.9016393442622951,
+    "rule_accuracy_on_covered": 0.7454545454545455,
+    "rule_covered_n": 110
+  },
+  "model_full": {
+    "accuracy": 0.8770491803278688,
+    "macro_precision": 0.8803947117978486,
+    "macro_recall": 0.8621794871794872,
+    "macro_f1": 0.8682806958542253,
+    "weighted_f1": 0.8763310608657764,
+    "per_class": {
+      "bug": {
+        "precision": 0.9024390243902439,
+        "recall": 0.9487179487179487,
+        "f1": 0.925,
+        "support": 39
+      },
+      "enhancement": {
+        "precision": 0.8205128205128205,
+        "recall": 0.9142857142857143,
+        "f1": 0.8648648648648649,
+        "support": 35
+      },
+      "documentation": {
+        "precision": 0.9565217391304348,
+        "recall": 0.7857142857142857,
+        "f1": 0.8627450980392157,
+        "support": 28
+      },
+      "question": {
+        "precision": 0.8421052631578947,
+        "recall": 0.8,
+        "f1": 0.8205128205128205,
+        "support": 20
+      }
+    },
+    "confusion_matrix": [
+      [
+        37,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        32,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        22,
+        1
+      ],
+      [
+        0,
+        4,
+        0,
+        16
+      ]
+    ],
+    "labels": [
+      "bug",
+      "enhancement",
+      "documentation",
+      "question"
+    ],
+    "n": 122
+  },
+  "model_title_only": {
+    "accuracy": 0.6967213114754098,
+    "macro_precision": 0.7094221835075494,
+    "macro_recall": 0.695558608058608,
+    "macro_f1": 0.6969825446183594,
+    "weighted_f1": 0.7000289366601995,
+    "per_class": {
+      "bug": {
+        "precision": 0.6829268292682927,
+        "recall": 0.717948717948718,
+        "f1": 0.7,
+        "support": 39
+      },
+      "enhancement": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6857142857142857,
+        "f1": 0.676056338028169,
+        "support": 35
+      },
+      "documentation": {
+        "precision": 0.9047619047619048,
+        "recall": 0.6785714285714286,
+        "f1": 0.7755102040816326,
+        "support": 28
+      },
+      "question": {
+        "precision": 0.5833333333333334,
+        "recall": 0.7,
+        "f1": 0.6363636363636364,
+        "support": 20
+      }
+    },
+    "confusion_matrix": [
+      [
+        28,
+        6,
+        1,
+        4
+      ],
+      [
+        6,
+        24,
+        1,
+        4
+      ],
+      [
+        4,
+        3,
+        19,
+        2
+      ],
+      [
+        3,
+        3,
+        0,
+        14
+      ]
+    ],
+    "labels": [
+      "bug",
+      "enhancement",
+      "documentation",
+      "question"
+    ],
+    "n": 122
+  },
+  "retrieval": {
+    "same_label_at_5": 0.6836065573770492,
+    "indexed_train_issues": 488
+  },
+  "cross_repo": {
+    "gradio->scikit-learn": {
+      "source": "gradio",
+      "target": "scikit-learn",
+      "train_n": 287,
+      "test_n": 225,
+      "metrics": {
+        "accuracy": 0.7022222222222222,
+        "macro_precision": 0.7656139742032506,
+        "macro_recall": 0.63245781995782,
+        "macro_f1": 0.6079561889409087,
+        "weighted_f1": 0.6618541727404207,
+        "per_class": {
+          "bug": {
+            "precision": 0.803921568627451,
+            "recall": 0.8541666666666666,
+            "f1": 0.8282828282828283,
+            "support": 96
+          },
+          "enhancement": {
+            "precision": 0.5929203539823009,
+            "recall": 0.8701298701298701,
+            "f1": 0.7052631578947368,
+            "support": 77
+          },
+          "documentation": {
+            "precision": 0.9,
+            "recall": 0.17307692307692307,
+            "f1": 0.2903225806451613,
+            "support": 52
+          }
+        },
+        "confusion_matrix": [
+          [
+            82,
+            14,
+            0
+          ],
+          [
+            9,
+            67,
+            1
+          ],
+          [
+            11,
+            32,
+            9
+          ]
+        ],
+        "labels": [
+          "bug",
+          "enhancement",
+          "documentation"
+        ],
+        "n": 225
+      }
+    },
+    "scikit-learn->gradio": {
+      "source": "scikit-learn",
+      "target": "gradio",
+      "train_n": 225,
+      "test_n": 287,
+      "metrics": {
+        "accuracy": 0.554006968641115,
+        "macro_precision": 0.5887217242851045,
+        "macro_recall": 0.5406987399770905,
+        "macro_f1": 0.4734202114580772,
+        "weighted_f1": 0.4864592980469128,
+        "per_class": {
+          "bug": {
+            "precision": 0.9545454545454546,
+            "recall": 0.63,
+            "f1": 0.7590361445783133,
+            "support": 100
+          },
+          "enhancement": {
+            "precision": 0.43661971830985913,
+            "recall": 0.9587628865979382,
+            "f1": 0.6,
+            "support": 97
+          },
+          "documentation": {
+            "precision": 0.375,
+            "recall": 0.03333333333333333,
+            "f1": 0.061224489795918366,
+            "support": 90
+          }
+        },
+        "confusion_matrix": [
+          [
+            63,
+            33,
+            4
+          ],
+          [
+            3,
+            93,
+            1
+          ],
+          [
+            0,
+            87,
+            3
+          ]
+        ],
+        "labels": [
+          "bug",
+          "enhancement",
+          "documentation"
+        ],
+        "n": 287
+      }
+    }
+  },
+  "sample_predictions": [
+    {
+      "id": "scikit-learn#24811",
+      "title": "Allow directly passing in responsibilities to GMM",
+      "true_label": "enhancement",
+      "predicted": "enhancement",
+      "confidence": 0.5554,
+      "top3": [
+        [
+          "enhancement",
+          0.5554
+        ],
+        [
+          "documentation",
+          0.1835
+        ],
+        [
+          "question",
+          0.172
+        ]
+      ]
+    },
+    {
+      "id": "gradio#11329",
+      "title": "`gr.load_chat` to accept optional `textbox=` argument",
+      "true_label": "enhancement",
+      "predicted": "bug",
+      "confidence": 0.6295,
+      "top3": [
+        [
+          "bug",
+          0.6295
+        ],
+        [
+          "enhancement",
+          0.2253
+        ],
+        [
+          "documentation",
+          0.1077
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#34845",
+      "title": "BIC-based model selection in plot_gmm_selection.py silently picks the wrong model under anisotropy severe enough to break its own initialization",
+      "true_label": "documentation",
+      "predicted": "documentation",
+      "confidence": 0.4696,
+      "top3": [
+        [
+          "documentation",
+          0.4696
+        ],
+        [
+          "bug",
+          0.3928
+        ],
+        [
+          "enhancement",
+          0.0741
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#33712",
+      "title": "Add replaced_undefined_by in classification metrics",
+      "true_label": "enhancement",
+      "predicted": "enhancement",
+      "confidence": 0.5879,
+      "top3": [
+        [
+          "enhancement",
+          0.5879
+        ],
+        [
+          "question",
+          0.2781
+        ],
+        [
+          "documentation",
+          0.0739
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#28679",
+      "title": "Slow training time when using train_test_split",
+      "true_label": "question",
+      "predicted": "question",
+      "confidence": 0.442,
+      "top3": [
+        [
+          "question",
+          0.442
+        ],
+        [
+          "bug",
+          0.2547
+        ],
+        [
+          "enhancement",
+          0.2324
+        ]
+      ]
+    },
+    {
+      "id": "gradio#13982",
+      "title": "Stopping a `.stream()` input runs the handler once more on the last chunk",
+      "true_label": "bug",
+      "predicted": "bug",
+      "confidence": 0.849,
+      "top3": [
+        [
+          "bug",
+          0.849
+        ],
+        [
+          "enhancement",
+          0.0771
+        ],
+        [
+          "documentation",
+          0.0468
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#16568",
+      "title": "'roc_auc_score' not working",
+      "true_label": "question",
+      "predicted": "enhancement",
+      "confidence": 0.4176,
+      "top3": [
+        [
+          "enhancement",
+          0.4176
+        ],
+        [
+          "question",
+          0.298
+        ],
+        [
+          "bug",
+          0.1919
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#34880",
+      "title": "SelectFromModel's `prefit` fails unless fit is called when set_output(transform=\"pandas\")",
+      "true_label": "documentation",
+      "predicted": "bug",
+      "confidence": 0.4258,
+      "top3": [
+        [
+          "bug",
+          0.4258
+        ],
+        [
+          "documentation",
+          0.3158
+        ],
+        [
+          "enhancement",
+          0.2066
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#24840",
+      "title": "OrdinalEncoder becomes slow in presence of numerous `nan` values",
+      "true_label": "enhancement",
+      "predicted": "enhancement",
+      "confidence": 0.3598,
+      "top3": [
+        [
+          "enhancement",
+          0.3598
+        ],
+        [
+          "bug",
+          0.2845
+        ],
+        [
+          "question",
+          0.263
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#35038",
+      "title": "`from sklearn.model_selection import *` raises ImportError since 1.8.0",
+      "true_label": "bug",
+      "predicted": "bug",
+      "confidence": 0.7216,
+      "top3": [
+        [
+          "bug",
+          0.7216
+        ],
+        [
+          "question",
+          0.165
+        ],
+        [
+          "enhancement",
+          0.0675
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#35246",
+      "title": "DOC Add scikit-reduce to the Related Projects page",
+      "true_label": "documentation",
+      "predicted": "documentation",
+      "confidence": 0.5092,
+      "top3": [
+        [
+          "documentation",
+          0.5092
+        ],
+        [
+          "bug",
+          0.2945
+        ],
+        [
+          "enhancement",
+          0.1256
+        ]
+      ]
+    },
+    {
+      "id": "gradio#11254",
+      "title": "[Feature request] gradio.mount_gradio_app support mcp_server argument",
+      "true_label": "enhancement",
+      "predicted": "enhancement",
+      "confidence": 0.5864,
+      "top3": [
+        [
+          "enhancement",
+          0.5864
+        ],
+        [
+          "question",
+          0.1899
+        ],
+        [
+          "documentation",
+          0.1259
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#35839",
+      "title": "Ridge can silently ignore solver=\"sag\" for sparse input with fit_intercept=True",
+      "true_label": "bug",
+      "predicted": "bug",
+      "confidence": 0.8843,
+      "top3": [
+        [
+          "bug",
+          0.8843
+        ],
+        [
+          "documentation",
+          0.0614
+        ],
+        [
+          "enhancement",
+          0.033
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#31931",
+      "title": "Allow common estimator checks to use `xfail_strict=True`",
+      "true_label": "enhancement",
+      "predicted": "enhancement",
+      "confidence": 0.8446,
+      "top3": [
+        [
+          "enhancement",
+          0.8446
+        ],
+        [
+          "bug",
+          0.0576
+        ],
+        [
+          "question",
+          0.051
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#35402",
+      "title": "`d2_tweedie_score` raises `ZeroDivisionError` when y_true is constant",
+      "true_label": "bug",
+      "predicted": "bug",
+      "confidence": 0.8415,
+      "top3": [
+        [
+          "bug",
+          0.8415
+        ],
+        [
+          "enhancement",
+          0.0715
+        ],
+        [
+          "documentation",
+          0.0524
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#34989",
+      "title": "Clarify parameter/hyperparameter terminology in the cross-validation workflow diagram",
+      "true_label": "documentation",
+      "predicted": "question",
+      "confidence": 0.3329,
+      "top3": [
+        [
+          "question",
+          0.3329
+        ],
+        [
+          "documentation",
+          0.2695
+        ],
+        [
+          "bug",
+          0.199
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#35713",
+      "title": "mean_absolute_percentage_error returns infinity for float16 zero targets",
+      "true_label": "bug",
+      "predicted": "bug",
+      "confidence": 0.6403,
+      "top3": [
+        [
+          "bug",
+          0.6403
+        ],
+        [
+          "question",
+          0.165
+        ],
+        [
+          "enhancement",
+          0.1436
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#34673",
+      "title": "Zero `sample_weight` raises ValueError in IsolationForest and Bagging estimators when bootstrap=False",
+      "true_label": "bug",
+      "predicted": "question",
+      "confidence": 0.4318,
+      "top3": [
+        [
+          "question",
+          0.4318
+        ],
+        [
+          "bug",
+          0.3589
+        ],
+        [
+          "enhancement",
+          0.1227
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#21335",
+      "title": "NDCG score doesn't work with binary relevance and a list of 1 element",
+      "true_label": "enhancement",
+      "predicted": "enhancement",
+      "confidence": 0.3476,
+      "top3": [
+        [
+          "enhancement",
+          0.3476
+        ],
+        [
+          "question",
+          0.3433
+        ],
+        [
+          "documentation",
+          0.1606
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#29046",
+      "title": "MAINT define a single time _estimator_has and refactor code",
+      "true_label": "enhancement",
+      "predicted": "enhancement",
+      "confidence": 0.4344,
+      "top3": [
+        [
+          "enhancement",
+          0.4344
+        ],
+        [
+          "question",
+          0.3123
+        ],
+        [
+          "bug",
+          0.1323
+        ]
+      ]
+    },
+    {
+      "id": "gradio#12519",
+      "title": "Allow downloading files from `gr.FileExplorer`",
+      "true_label": "enhancement",
+      "predicted": "enhancement",
+      "confidence": 0.726,
+      "top3": [
+        [
+          "enhancement",
+          0.726
+        ],
+        [
+          "documentation",
+          0.1151
+        ],
+        [
+          "question",
+          0.0899
+        ]
+      ]
+    },
+    {
+      "id": "gradio#11718",
+      "title": "API Documentation: Copy as markdown",
+      "true_label": "enhancement",
+      "predicted": "documentation",
+      "confidence": 0.5979,
+      "top3": [
+        [
+          "documentation",
+          0.5979
+        ],
+        [
+          "enhancement",
+          0.2171
+        ],
+        [
+          "question",
+          0.1513
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#35817",
+      "title": "FastICA whitening can lose rank when a singular/eigenvector has a zero first element",
+      "true_label": "bug",
+      "predicted": "bug",
+      "confidence": 0.7523,
+      "top3": [
+        [
+          "bug",
+          0.7523
+        ],
+        [
+          "enhancement",
+          0.096
+        ],
+        [
+          "documentation",
+          0.077
+        ]
+      ]
+    },
+    {
+      "id": "gradio#12704",
+      "title": "Better Group docs",
+      "true_label": "documentation",
+      "predicted": "documentation",
+      "confidence": 0.9562,
+      "top3": [
+        [
+          "documentation",
+          0.9562
+        ],
+        [
+          "enhancement",
+          0.0188
+        ],
+        [
+          "question",
+          0.0177
+        ]
+      ]
+    },
+    {
+      "id": "gradio#13917",
+      "title": "Smarter queue ETAs using request metadata",
+      "true_label": "enhancement",
+      "predicted": "enhancement",
+      "confidence": 0.8467,
+      "top3": [
+        [
+          "enhancement",
+          0.8467
+        ],
+        [
+          "question",
+          0.0623
+        ],
+        [
+          "documentation",
+          0.0543
+        ]
+      ]
+    },
+    {
+      "id": "gradio#11144",
+      "title": "Support creating \"walkthroughs\" for complex Gradio apps",
+      "true_label": "enhancement",
+      "predicted": "enhancement",
+      "confidence": 0.7683,
+      "top3": [
+        [
+          "enhancement",
+          0.7683
+        ],
+        [
+          "documentation",
+          0.1101
+        ],
+        [
+          "bug",
+          0.0639
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#34993",
+      "title": "GaussianRandomProjection and SparseRandomProjection with n_components=\"auto\" break get_feature_names_out and pandas output",
+      "true_label": "bug",
+      "predicted": "bug",
+      "confidence": 0.5242,
+      "top3": [
+        [
+          "bug",
+          0.5242
+        ],
+        [
+          "enhancement",
+          0.2929
+        ],
+        [
+          "question",
+          0.1226
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#34145",
+      "title": "sklearn.callbacks._transport.open_listener should document thread-safety requirements",
+      "true_label": "documentation",
+      "predicted": "documentation",
+      "confidence": 0.5793,
+      "top3": [
+        [
+          "documentation",
+          0.5793
+        ],
+        [
+          "enhancement",
+          0.2007
+        ],
+        [
+          "question",
+          0.1384
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#19247",
+      "title": "Normalized random matrix of Gaussian random projection?",
+      "true_label": "question",
+      "predicted": "question",
+      "confidence": 0.3853,
+      "top3": [
+        [
+          "question",
+          0.3853
+        ],
+        [
+          "enhancement",
+          0.3672
+        ],
+        [
+          "documentation",
+          0.1492
+        ]
+      ]
+    },
+    {
+      "id": "gradio#13721",
+      "title": "https://a065eeef0709b73f4b.gradio.live/",
+      "true_label": "bug",
+      "predicted": "bug",
+      "confidence": 0.9485,
+      "top3": [
+        [
+          "bug",
+          0.9485
+        ],
+        [
+          "documentation",
+          0.0351
+        ],
+        [
+          "enhancement",
+          0.0134
+        ]
+      ]
+    }
+  ],
+  "model_errors": [
+    {
+      "id": "gradio#11329",
+      "title": "`gr.load_chat` to accept optional `textbox=` argument",
+      "true_label": "enhancement",
+      "predicted": "bug",
+      "confidence": 0.6295,
+      "top3": [
+        [
+          "bug",
+          0.6295
+        ],
+        [
+          "enhancement",
+          0.2253
+        ],
+        [
+          "documentation",
+          0.1077
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#16568",
+      "title": "'roc_auc_score' not working",
+      "true_label": "question",
+      "predicted": "enhancement",
+      "confidence": 0.4176,
+      "top3": [
+        [
+          "enhancement",
+          0.4176
+        ],
+        [
+          "question",
+          0.298
+        ],
+        [
+          "bug",
+          0.1919
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#34880",
+      "title": "SelectFromModel's `prefit` fails unless fit is called when set_output(transform=\"pandas\")",
+      "true_label": "documentation",
+      "predicted": "bug",
+      "confidence": 0.4258,
+      "top3": [
+        [
+          "bug",
+          0.4258
+        ],
+        [
+          "documentation",
+          0.3158
+        ],
+        [
+          "enhancement",
+          0.2066
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#34989",
+      "title": "Clarify parameter/hyperparameter terminology in the cross-validation workflow diagram",
+      "true_label": "documentation",
+      "predicted": "question",
+      "confidence": 0.3329,
+      "top3": [
+        [
+          "question",
+          0.3329
+        ],
+        [
+          "documentation",
+          0.2695
+        ],
+        [
+          "bug",
+          0.199
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#34673",
+      "title": "Zero `sample_weight` raises ValueError in IsolationForest and Bagging estimators when bootstrap=False",
+      "true_label": "bug",
+      "predicted": "question",
+      "confidence": 0.4318,
+      "top3": [
+        [
+          "question",
+          0.4318
+        ],
+        [
+          "bug",
+          0.3589
+        ],
+        [
+          "enhancement",
+          0.1227
+        ]
+      ]
+    },
+    {
+      "id": "gradio#11718",
+      "title": "API Documentation: Copy as markdown",
+      "true_label": "enhancement",
+      "predicted": "documentation",
+      "confidence": 0.5979,
+      "top3": [
+        [
+          "documentation",
+          0.5979
+        ],
+        [
+          "enhancement",
+          0.2171
+        ],
+        [
+          "question",
+          0.1513
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#34521",
+      "title": "Doc CI failure due to seaborn bug",
+      "true_label": "documentation",
+      "predicted": "bug",
+      "confidence": 0.4548,
+      "top3": [
+        [
+          "bug",
+          0.4548
+        ],
+        [
+          "documentation",
+          0.3691
+        ],
+        [
+          "enhancement",
+          0.0892
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#17514",
+      "title": "Consistent ColumnTransformer for intersecting lists of columns",
+      "true_label": "question",
+      "predicted": "enhancement",
+      "confidence": 0.5237,
+      "top3": [
+        [
+          "enhancement",
+          0.5237
+        ],
+        [
+          "question",
+          0.3251
+        ],
+        [
+          "bug",
+          0.0844
+        ]
+      ]
+    },
+    {
+      "id": "scikit-learn#35420",
+      "title": "Example on how to use array API to accelerate a complex pipeline on a GPU",
+      "true_label": "documentation",
+      "predicted": "enhancement",
+      "confidence": 0.4245,
+      "top3": [
+        [
+          "enhancement",
+          0.4245
+        ],
+        [
+          "bug",
+          0.2535
+        ],
+        [
+          "documentation",
+          0.2518
+        ]
+      ]
+    },
+    {
+      "id": "gradio#10587",
+      "title": "Gradio Block() can't detect imported library like numpy in jupyter notebook",
+      "true_label": "documentation",
+      "predicted": "bug",
+      "confidence": 0.8684,
+      "top3": [
+        [
+          "bug",
+          0.8684
+        ],
+        [
+          "documentation",
+          0.0628
+        ],
+        [
+          "enhancement",
+          0.0486
+        ]
+      ]
+    }
+  ],
+  "label_display": {
+    "bug": "Bug / 故障",
+    "enhancement": "Enhancement / 功能建议",
+    "documentation": "Documentation / 文档",
+    "question": "Question / 使用提问"
+  },
+  "limits": [
+    "610 single-label issues sampled from GitHub label queries; labels are maintainer labels, not gold-standard truth.",
+    "Question labels only come from scikit-learn; documentation mostly comes from Gradio; cross-repo transfer is limited.",
+    "Random stratified split may put near-duplicate issues in both train and test; no temporal/group split in MVP.",
+    "Rules and model only route/suggest; a human confirm step is required in the UI.",
+    "Similarity uses same-label@5 as a rough proxy, not a duplicate-detection benchmark."
+  ]
+}
