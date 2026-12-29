@@ -30,8 +30,9 @@ _CODE_FENCE = re.compile(r"```.*?```", re.DOTALL)
 def clean_text(title: str, body: str | None, *, keep_code: bool = False, max_body: int = 6000) -> str:
     """Return a readable, lower-noise string for rules and TF-IDF.
 
-    We remove HTML, URLs and @mentions, but keep markdown wording and (by
-    default) code/stack traces because they carry useful bug signals.
+    We remove HTML, URLs, @mentions and (by default) fenced code blocks;
+    inline code and markdown prose remain. The keyword rules receive the raw
+    title/body separately, so they can still match code-related words.
     """
     title = (title or "").replace("\r", " ").strip()
     body = (body or "").replace("\r", " ").strip()
